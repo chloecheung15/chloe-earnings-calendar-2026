@@ -33,28 +33,6 @@
     "year": 2026
   },
   {
-    "date": "2026-11-03",
-    "epsEstimate": 1.9704,
-    "hour": "amc",
-    "quarter": 3,
-    "revenueEstimate": 13224822708,
-    "source": "Finnhub Earnings Calendar",
-    "symbol": "AMD",
-    "theme": "AI GPU / Data Center",
-    "year": 2026
-  },
-  {
-    "date": "2026-11-03",
-    "epsEstimate": 1.0979,
-    "hour": "amc",
-    "quarter": 3,
-    "revenueEstimate": 3397052074,
-    "source": "Finnhub Earnings Calendar",
-    "symbol": "ANET",
-    "theme": "AI Networking",
-    "year": 2026
-  },
-  {
     "date": "2026-12-02",
     "epsEstimate": 0.6087,
     "hour": "amc",
