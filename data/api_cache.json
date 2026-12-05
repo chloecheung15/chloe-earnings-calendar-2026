@@ -22,17 +22,6 @@
     "year": 2026
   },
   {
-    "date": "2026-11-04",
-    "epsEstimate": -0.3893,
-    "hour": "amc",
-    "quarter": 3,
-    "revenueEstimate": 55879613,
-    "source": "Finnhub Earnings Calendar",
-    "symbol": "LEU",
-    "theme": "HALEU / Nuclear Fuel",
-    "year": 2026
-  },
-  {
     "date": "2026-12-02",
     "epsEstimate": 0.6087,
     "hour": "amc",
