@@ -1,27 +1,5 @@
 [
   {
-    "date": "2026-11-06",
-    "epsEstimate": -0.2509,
-    "hour": "bmo",
-    "quarter": 3,
-    "revenueEstimate": 1040910,
-    "source": "Finnhub Earnings Calendar",
-    "symbol": "OKLO",
-    "theme": "Advanced Nuclear / Regulatory",
-    "year": 2026
-  },
-  {
-    "date": "2026-11-06",
-    "epsEstimate": 2.916,
-    "hour": "bmo",
-    "quarter": 3,
-    "revenueEstimate": 6084287722,
-    "source": "Finnhub Earnings Calendar",
-    "symbol": "VST",
-    "theme": "Power / Data Center Demand",
-    "year": 2026
-  },
-  {
     "date": "2026-12-02",
     "epsEstimate": 0.6087,
     "hour": "amc",
