@@ -22,17 +22,6 @@
     "year": 2027
   },
   {
-    "date": "2026-11-12",
-    "epsEstimate": -0.1244,
-    "hour": "bmo",
-    "quarter": 3,
-    "revenueEstimate": 250796121,
-    "source": "Finnhub Earnings Calendar",
-    "symbol": "LUNR",
-    "theme": "Moon / NASA Contracts",
-    "year": 2026
-  },
-  {
     "date": "2026-12-17",
     "epsEstimate": 39.3915,
     "hour": "amc",
