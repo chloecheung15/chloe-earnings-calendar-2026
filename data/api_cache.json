@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-12-02",
-    "epsEstimate": 0.6087,
-    "hour": "amc",
-    "quarter": 3,
-    "revenueEstimate": 1685817056,
-    "source": "Finnhub Earnings Calendar",
-    "symbol": "SNOW",
-    "theme": "AI Data Cloud",
-    "year": 2027
-  },
-  {
     "date": "2026-12-17",
     "epsEstimate": 39.4917,
     "hour": "amc",
